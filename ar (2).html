@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>علاء عادل | مونتاج فيديو وإعلانات بالذكاء الاصطناعي وصفحات هبوط</title>
+<meta name="description" content="استوديو فردي للمونتاج وإعلانات الفيديو المولدة بالذكاء الاصطناعي وتصميم صفحات الهبوط. من البريف حتى التسليم بيد واحدة.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="canonical" href="https://alaasofyan64-max.github.io/ar.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="علاء عادل | مونتاج وإعلانات بالذكاء الاصطناعي وصفحات هبوط">
+<meta property="og:description" content="مونتاج فيديو، إعلانات مولدة بالذكاء الاصطناعي، وصفحات هبوط مكتوبة يدويا. يد واحدة من البريف حتى التسليم.">
+<meta property="og:url" content="https://alaasofyan64-max.github.io/ar.html">
+<meta property="og:image" content="https://alaasofyan64-max.github.io/sanad-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23c6a972' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0a0b;
+    --bg-soft:#101012;
+    --card:#121214;
+    --line:rgba(255,255,255,.09);
+    --line-strong:rgba(255,255,255,.16);
+    --ink:#f2eee7;
+    --muted:#a5a097;
+    --muted-dim:#8d8880;
+    --brass:#c6a972;
+    --radius:18px;
+    --max:1160px;
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"IBM Plex Sans Arabic","Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-weight:400;
+    font-size:17px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:rgba(198,169,114,.28)}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+  .skip{position:absolute;right:-9999px;top:0;background:var(--ink);color:#000;padding:10px 16px;z-index:200}
+  .skip:focus{right:16px;top:16px}
+
+  h1,h2,h3{margin:0;font-weight:400}
+  h2{font-family:"Amiri",Georgia,serif;font-size:clamp(30px,4vw,46px);line-height:1.35;letter-spacing:0}
+  h3{font-size:19px;line-height:1.6;font-weight:600;letter-spacing:0}
+  .lede{color:var(--muted);font-size:17.5px;line-height:1.9;max-width:58ch}
+  .eyebrow{
+    font-size:12.5px;font-weight:500;letter-spacing:0;
+    color:var(--muted-dim);margin:0 0 16px;
+  }
+  .eyebrow .dot{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--brass);vertical-align:middle;margin:0 0 3px 9px}
+  section{padding:clamp(72px,9vw,120px) 0;position:relative}
+  .section-head{display:flex;gap:40px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;margin-bottom:clamp(36px,4vw,56px)}
+  .section-head .lede{max-width:46ch;font-size:16px}
+
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(10,10,11,.72);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;
+    transition:border-color .35s var(--ease),background .35s var(--ease);
+  }
+  header.scrolled{border-bottom-color:var(--line);background:rgba(10,10,11,.88)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+  .brand{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:600}
+  .brand .mark{
+    width:32px;height:32px;border:1px solid var(--line-strong);border-radius:8px;
+    display:grid;place-items:center;font-family:"Amiri",Georgia,serif;
+    font-size:17px;color:var(--brass);
+  }
+  .brand span.sub{color:var(--muted-dim);font-weight:400;font-size:13px}
+  .nav-links{display:flex;align-items:center;gap:28px}
+  .nav-links a{font-size:14.5px;color:var(--muted);transition:color .2s var(--ease)}
+  .nav-links a:hover{color:var(--ink)}
+  .lang{
+    font-size:12.5px;color:var(--muted-dim);border:1px solid var(--line);border-radius:999px;
+    padding:6px 12px;transition:color .25s var(--ease),border-color .25s var(--ease)
+  }
+  .lang:hover{color:var(--brass);border-color:rgba(198,169,114,.4)}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;justify-content:center;
+    border-radius:999px;padding:13px 24px;font-size:14.5px;font-weight:500;
+    border:1px solid var(--line-strong);color:var(--ink);
+    transition:transform .3s var(--ease),background .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease);
+    white-space:nowrap;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--ink);color:#0a0a0b;border-color:var(--ink)}
+  .btn-primary:hover{background:var(--brass);border-color:var(--brass);color:#0a0a0b}
+  .btn-ghost{background:transparent}
+  .btn-ghost:hover{border-color:var(--brass);color:var(--brass)}
+  .btn .arrow{transition:transform .3s var(--ease)}
+  .btn:hover .arrow{transform:translate(-2px,-2px)}
+
+  .hero{padding-top:clamp(60px,8vw,110px);padding-bottom:clamp(52px,7vw,92px);position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:-30% -20% 40% 40%;pointer-events:none;
+    background:radial-gradient(60% 60% at 70% 40%,rgba(198,169,114,.13),transparent 70%);
+    filter:blur(10px);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background:linear-gradient(to left,var(--line) 1px,transparent 1px) 0 0/25% 100%;
+    mask-image:linear-gradient(to bottom,rgba(0,0,0,.5),transparent 60%);
+    -webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.5),transparent 60%);
+  }
+  .hero .wrap{position:relative;z-index:1}
+  .hero h1{
+    font-family:"Amiri",Georgia,serif;
+    font-size:clamp(40px,6.4vw,78px);
+    line-height:1.22;letter-spacing:0;
+    max-width:18ch;margin:0 0 24px;
+  }
+  .hero h1 em{font-style:normal;color:var(--brass)}
+  .hero .lede{font-size:clamp(16.5px,1.5vw,19px);max-width:54ch}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+  .hero-note{display:flex;gap:26px;flex-wrap:wrap;margin-top:46px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted-dim);font-size:13.5px}
+  .hero-note b{color:var(--muted);font-weight:500}
+
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0}
+  .strip ul{list-style:none;margin:0;padding:20px 0;display:flex;flex-wrap:wrap;gap:12px 38px;justify-content:space-between;align-items:center}
+  .strip li{font-size:13px;color:var(--muted-dim);display:flex;align-items:center;gap:9px}
+  .strip li::before{content:"";width:4px;height:4px;background:var(--brass);border-radius:50%;opacity:.9}
+
+  .work-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012));
+    border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:border-color .35s var(--ease),transform .35s var(--ease);
+  }
+  .card:hover{border-color:var(--line-strong);transform:translateY(-3px)}
+  .card.feature{grid-column:span 6}
+  .card.third{grid-column:span 2}
+  .card-media{position:relative;overflow:hidden;background:#0d0d0f;border-bottom:1px solid var(--line)}
+  .card.feature .card-media{aspect-ratio:16/9;background:#0d0d0f}
+  .card.feature .card-media .shot{width:100%;height:100%;object-fit:cover;object-position:top center}
+  .card.feature .card-media .phone{
+    position:absolute;left:26px;bottom:22px;width:19%;max-width:158px;height:74%;
+    object-fit:cover;object-position:top center;border-radius:12px;
+    border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 48px rgba(0,0,0,.6);
+  }
+  .card-media.placeholder{
+    aspect-ratio:16/10;display:grid;place-items:center;
+    background:
+      radial-gradient(120% 120% at 80% 0%,rgba(198,169,114,.07),transparent 55%),
+      repeating-linear-gradient(45deg,rgba(255,255,255,.022) 0 1px,transparent 1px 9px),
+      #0d0d0f;
+  }
+  .card-media.placeholder .frame{
+    width:54px;height:54px;border:1px solid var(--line-strong);border-radius:12px;
+    display:grid;place-items:center;color:var(--muted-dim);
+  }
+  .card-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .card-top{display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .tag{font-size:12px;color:var(--muted-dim)}
+  .pill{
+    font-size:11.5px;color:var(--brass);
+    border:1px solid rgba(198,169,114,.32);border-radius:999px;padding:3px 11px;white-space:nowrap;
+  }
+  .card p{margin:0;color:var(--muted);font-size:15px;line-height:1.85}
+  .card-link{margin-top:auto;padding-top:14px;display:inline-flex;align-items:center;gap:8px;font-size:14.5px;color:var(--ink);font-weight:500}
+  .card-link:hover{color:var(--brass)}
+  .card-link .arrow{transition:transform .3s var(--ease)}
+  .card-link:hover .arrow{transform:translate(-2px,-2px)}
+  .work-foot{margin-top:26px;color:var(--muted-dim);font-size:14px}
+
+  .services{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .service{
+    border:1px solid var(--line);border-radius:var(--radius);padding:30px 30px 26px;
+    background:linear-gradient(180deg,rgba(255,255,255,.028),transparent 70%);
+    display:flex;flex-direction:column;gap:14px;transition:border-color .35s var(--ease)
+  }
+  .service:hover{border-color:var(--line-strong)}
+  .service .num{font-size:12.5px;color:var(--brass)}
+  .service h3{font-family:"Amiri",Georgia,serif;font-size:25px;font-weight:700}
+  .service p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.9}
+  .service ul{margin:2px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+  .service li{font-size:14.5px;color:var(--muted);display:flex;gap:10px;align-items:flex-start;line-height:1.7}
+  .service li::before{content:"";flex:0 0 auto;width:5px;height:5px;border-radius:50%;background:var(--brass);margin-top:11px;opacity:.75}
+  .service .price{
+    margin-top:auto;padding-top:18px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    font-size:14px;color:var(--muted-dim)
+  }
+  .service .price b{color:var(--ink);font-weight:600;font-size:17px}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+  .step{padding:28px 0 0 28px;border-left:1px solid var(--line)}
+  .step:last-child{border-left:0;padding-left:0}
+  .step .n{font-family:"Amiri",Georgia,serif;font-size:16px;color:var(--brass);display:block;margin-bottom:12px}
+  .step h3{margin-bottom:8px;font-size:18px}
+  .step p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.85}
+
+  .about{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(32px,5vw,72px);align-items:start}
+  .about-copy p{color:var(--muted);font-size:16.5px;line-height:2;margin:0 0 16px;max-width:62ch}
+  .about-copy p:first-of-type{color:var(--ink);font-size:19.5px;line-height:1.9}
+  .facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .facts li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .facts span:first-child{color:var(--muted-dim)}
+  .facts span:last-child{color:var(--ink);text-align:left}
+
+  .contact{padding-bottom:clamp(80px,9vw,126px)}
+  .contact-card{
+    border:1px solid var(--line);border-radius:24px;padding:clamp(30px,5vw,60px);
+    background:
+      radial-gradient(90% 120% at 90% 0%,rgba(198,169,114,.10),transparent 60%),
+      linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.008));
+    display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,56px);align-items:center;
+  }
+  .contact-card h2{margin-bottom:14px}
+  .contact-card .lede{font-size:16px}
+  .mail{
+    display:inline-flex;align-items:center;gap:12px;margin-top:22px;
+    font-size:clamp(17px,2vw,22px);font-family:"IBM Plex Sans Arabic",sans-serif;direction:ltr;
+    border-bottom:1px solid rgba(198,169,114,.4);padding-bottom:4px;
+    transition:color .25s var(--ease),border-color .25s var(--ease)
+  }
+  .mail:hover{color:var(--brass);border-color:var(--brass)}
+  .send-list{list-style:none;margin:0;padding:0}
+  .send-list li{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--muted);line-height:1.75}
+  .send-list li:last-child{border-bottom:0}
+  .send-list b{color:var(--ink);font-weight:600}
+  .profiles{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+
+  footer{border-top:1px solid var(--line);padding:32px 0 44px}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted-dim)}
+  .foot a:hover{color:var(--ink)}
+
+  .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    .js .reveal{opacity:1;transform:none;transition:none}
+    .card:hover,.btn:hover{transform:none}
+  }
+
+  @media (max-width:960px){
+    .card.third{grid-column:span 6}
+    .card.feature .card-media{aspect-ratio:4/3}
+    .card.feature .card-media .phone{width:24%;left:16px;bottom:14px;height:70%}
+    .service-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .step{border-left:0;border-bottom:1px solid var(--line);padding:24px 0}
+    .about-grid{grid-template-columns:1fr}
+    .contact-card{grid-template-columns:1fr}
+  }
+  @media (max-width:720px){
+    body{font-size:16px}
+    .wrap{padding:0 20px}
+    .nav{height:68px}
+    .nav-links{display:none}
+    .brand span.sub{display:none}
+    .hero-note{gap:12px 20px;font-size:12.5px}
+    .strip ul{gap:10px 20px;justify-content:flex-start}
+    .steps{grid-template-columns:1fr}
+    .card-body{padding:20px}
+    .facts li{font-size:13.5px}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تجاوز إلى المحتوى</a>
+
+<header id="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="علاء عادل، الصفحة الرئيسية">
+      <span class="mark" aria-hidden="true">ع</span>
+      <span>علاء عادل</span>
+      <span class="sub">استوديو</span>
+    </a>
+    <nav class="nav-links" aria-label="أقسام الموقع">
+      <a href="#work">الأعمال</a>
+      <a href="#services">الخدمات</a>
+      <a href="#process">طريقة العمل</a>
+      <a href="#about">عني</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:12px">
+      <a class="lang" href="index.html" hreflang="en" lang="en">English</a>
+      <a class="btn btn-primary" href="#contact">ابدأ مشروعا <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow reveal"><span class="dot"></span>مونتاج · إنتاج بالذكاء الاصطناعي · صفحات هبوط</p>
+      <h1 class="reveal">فيديو يشد الانتباه، <em>وصفحات تكمل المهمة.</em></h1>
+      <p class="lede reveal">أحرر الفيديو الطويل والرأسي، وأنتج إعلانات مولدة بالذكاء الاصطناعي، وأبني صفحات الهبوط التي توصل إليها. يد واحدة من البريف حتى التسليم.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#contact">ابدأ مشروعا <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="#work">شاهد الأعمال</a>
+      </div>
+      <div class="hero-note reveal">
+        <span><b>المقر</b> · القاهرة، UTC+2</span>
+        <span><b>استوديو فردي</b> · بلا وسطاء</span>
+        <span><b>تسعير ثابت</b> · يحدد قبل البدء</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <ul>
+        <li>مونتاج الفيديو الطويل</li>
+        <li>شورتس ومقاطع رأسية</li>
+        <li>إعلانات بالذكاء الاصطناعي</li>
+        <li>صفحات هبوط</li>
+        <li>موشن وعناوين</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">أعمال مختارة</p>
+          <h2>رف قصير، بلا مبالغة.</h2>
+        </div>
+        <p class="lede">نماذج جديدة قيد التنفيذ وستضاف هنا فور انتهاء كل واحد منها. المعروض عمل أنجزته فعلا، لا نموذج لما أتمنى إنجازه.</p>
+      </div>
+
+      <div class="work-grid">
+        <article class="card feature reveal">
+          <div class="card-media">
+            <img class="shot" src="sanad-home.jpg" alt="قالب سند، الصفحة الرئيسية على شاشة حاسوب" width="1440" height="1985" loading="lazy">
+            <img class="phone" src="sanad-mobile.jpg" alt="قالب سند على شاشة هاتف" width="390" height="1053" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="tag">قالب صفحة هبوط · 3 صفحات · عربي من اليمين لليسار</span>
+              <span class="pill">متاح مباشرة</span>
+            </div>
+            <h3>سند</h3>
+            <p>قالب عربي للوكالات والاستوديوهات: الرئيسية وصفحة عن الشركة وصفحة الأسعار، بوضعين فاتح وداكن يحتفظ بهما الزائر، مكتوب بـHTML وCSS يدويا بلا أي اعتماديات.</p>
+            <a class="card-link" href="https://alaasofyan64-max.github.io/sanad-demo/" target="_blank" rel="noopener">شاهد العرض الحي <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card third reveal">
+          <div class="card-media placeholder" aria-hidden="true">
+            <span class="frame"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5 15 10l-8 5.5V4.5Z"/></svg></span>
+          </div>
+          <div class="card-body">
+            <div class="card-top"><span class="tag">إعلان فيديو</span><span class="pill">قيد التنفيذ</span></div>
+            <h3>إعلان منتج</h3>
+            <p>فيلم قصير لمنتج مبني من لقطات مولدة، يحرر ويدرج كما لو كان تصويرا حقيقيا.</p>
+          </div>
+        </article>
+
+        <article class="card third reveal">
+          <div class="card-media placeholder" aria-hidden="true">
+            <span class="frame"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="7" height="15" rx="1.6"/><path d="M9.5 14.6h1"/></svg></span>
+          </div>
+          <div class="card-body">
+            <div class="card-top"><span class="tag">مقاطع رأسية</span><span class="pill">قيد التنفيذ</span></div>
+            <h3>مقاطع مختصرة</h3>
+            <p>عمل طويل يقطع إلى نسخ رأسية لريلز وشورتس وتيك توك.</p>
+          </div>
+        </article>
+
+        <article class="card third reveal">
+          <div class="card-media placeholder" aria-hidden="true">
+            <span class="frame"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="14" height="12" rx="1.8"/><path d="M3 8h14M8 8v8"/></svg></span>
+          </div>
+          <div class="card-body">
+            <div class="card-top"><span class="tag">صفحة هبوط</span><span class="pill">قيد التنفيذ</span></div>
+            <h3>صفحة خدمة</h3>
+            <p>صفحة واحدة لنشاط خدمي، مبنية حول خطوة واحدة واضحة للزائر.</p>
+          </div>
+        </article>
+      </div>
+      <p class="work-foot">أماكن متروكة فارغة عن قصد. الأعمال الثلاثة التالية قيد الإنجاز، لا مستعارة.</p>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">الخدمات</p>
+          <h2>أربع خدمات، تنفذ كما يجب.</h2>
+        </div>
+        <p class="lede">الأسعار أدناه نقطة بداية. السعر النهائي يحدد بعد بريف قصير، فتدفع مقابل العمل الذي تحتاجه فعلا.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service reveal">
+          <span class="num">01</span>
+          <h3>مونتاج الفيديو</h3>
+          <p>الحكاية أولا ثم الإيقاع. أفلام وثائقية ومواد تعريفية وتجارية، من الخام إلى نسخة نهائية.</p>
+          <ul>
+            <li>تجميع وبناء وإيقاع</li>
+            <li>موازنة صوت وموسيقى</li>
+            <li>تصحيح ألوان</li>
+            <li>نصوص مكتوبة وتسليم بكل الصيغ</li>
+          </ul>
+          <div class="price"><span>يبدأ من</span><b>$75</b></div>
+        </article>
+
+        <article class="service reveal">
+          <span class="num">02</span>
+          <h3>شورتس ومقاطع رأسية</h3>
+          <p>مقاطع مختصرة من فيلمك الطويل، أو مبنية من الصفر للسوشيال.</p>
+          <ul>
+            <li>خطاف داخل أول ثانيتين</li>
+            <li>نصوص مدمجة وإطارات آمنة</li>
+            <li>إعادة تأطير لا قص فقط</li>
+            <li>دفعات من مادة واحدة</li>
+          </ul>
+          <div class="price"><span>يبدأ من</span><b>$35</b></div>
+        </article>
+
+        <article class="service reveal">
+          <span class="num">03</span>
+          <h3>إعلانات فيديو بالذكاء الاصطناعي</h3>
+          <p>الفكرة واللقطات المولدة والمونتاج والصوت والتدريج. إعلانات منتجات وإعلانات بأسلوب UGC كان تصويرها سيحتاج فريقا كاملا.</p>
+          <ul>
+            <li>فكرة وخطة لقطات</li>
+            <li>لقطات مولدة بهوية بصرية ثابتة</li>
+            <li>مونتاج وصوت وتعليق</li>
+            <li>نسخ لكل منصة</li>
+          </ul>
+          <div class="price"><span>يبدأ من</span><b>$120</b></div>
+        </article>
+
+        <article class="service reveal">
+          <span class="num">04</span>
+          <h3>صفحات الهبوط</h3>
+          <p>HTML وCSS مكتوبتان يدويا، بلا أدوات بناء صفحات. صفحة سريعة التحميل تقول شيئا واحدا بوضوح.</p>
+          <ul>
+            <li>هيكل وتوجيه للنصوص</li>
+            <li>متوافقة مع كل الشاشات</li>
+            <li>ترميز سهل الوصول وتحميل سريع</li>
+            <li>تسليم مع الملفات المصدرية</li>
+          </ul>
+          <div class="price"><span>يبدأ من</span><b>$250</b></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">طريقة العمل</p>
+          <h2>أربع خطوات، بلا مفاجآت.</h2>
+        </div>
+        <p class="lede">تعرف دائما ما الخطوة التالية، وما التكلفة، ومتى يصل العمل.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="n">01</span>
+          <h3>البريف</h3>
+          <p>ترسل الهدف والمادة الخام والموعد النهائي. أعود إليك بالخطة والسعر والتاريخ.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">02</span>
+          <h3>الاتجاه</h3>
+          <p>اتجاه أولي قبل تنفيذ أي شيء: المونتاج أو الشكل أو هيكل الصفحة. جولة ملاحظات هنا توفر ثلاثا لاحقا.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">03</span>
+          <h3>التنفيذ</h3>
+          <p>النسخة الأولى أو البناء الأول، ثم جولات المراجعة المتفق عليها في الخطة. لا شيء يتغير قبل ملاحظاتك.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">04</span>
+          <h3>التسليم</h3>
+          <p>الملفات النهائية بالصيغ التي تحتاجها، والملفات المصدرية عند الطلب. كل شيء مسمى وجاهز للنشر.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">عني</p>
+          <h2>الشخص الذي تتحدث معه هو من ينفذ العمل.</h2>
+        </div>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>أنا علاء عادل. أحرر فيديو بأسلوب وثائقي، وأولد المشاهد بالذكاء الاصطناعي حين يتعذر تصويرها، وأبني صفحات الهبوط بـHTML وCSS يدويا.</p>
+          <p>أعمل منفردا، وهذا ما يحفظ التفاصيل: من يقرأ بريفك هو من ينفذ المونتاج، ويراجع التصدير، ويجيب رسالتك الأخيرة.</p>
+          <p>قبل الفيديو والويب صممت وصنعت ملابس، من الباترون إلى القطعة النهائية، بمواعيد تسليم ثابتة للعملاء. من هناك جاءت العادة: قياس ينجح من أول مرة، وموعد تسليم لا يتأخر.</p>
+        </div>
+        <ul class="facts reveal">
+          <li><span>المقر</span><span>القاهرة، مصر · UTC+2</span></li>
+          <li><span>أعمل مع</span><span>عملاء حول العالم</span></li>
+          <li><span>اللغات</span><span>العربية · الإنجليزية كتابة</span></li>
+          <li><span>الأدوات</span><span>HTML وCSS، ffmpeg، توليد فيديو</span></li>
+          <li><span>التسعير</span><span>ثابت، بعد بريف قصير</span></li>
+          <li><span>التسليم</span><span>الملفات المصدرية عند الطلب</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <div>
+          <p class="eyebrow">تواصل</p>
+          <h2>قل لي ما تحتاجه.</h2>
+          <p class="lede">أرسل الهدف، واللقطات أو المنتج، ومرجعا يعجبك، والموعد النهائي. تصلك خطة وسعر ثابت. وإن أردت الحكم على العمل أولا، ابدأ بمهمة تجريبية صغيرة مدفوعة.</p>
+          <a class="mail" href="mailto:alaa.sofyan64@gmail.com">alaa.sofyan64@gmail.com</a>
+          <div class="profiles">
+            <a class="btn btn-ghost" href="https://www.freelancer.com/u/alaadelvideo" target="_blank" rel="noopener">بروفايل فري لانسر <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="https://contra.com/alaa_adel_k4jn08qd" target="_blank" rel="noopener">بروفايل كونترا <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <ul class="send-list">
+          <li><b>الهدف.</b> ما المطلوب من الفيديو أو الصفحة.</li>
+          <li><b>المادة.</b> اللقطات أو صور المنتج أو هوية العلامة.</li>
+          <li><b>مرجع.</b> شيء واحد يعجبك شكله.</li>
+          <li><b>الموعد النهائي.</b> متى يجب أن يكون جاهزا.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> علاء عادل. مكتوب يدويا، مستضاف على GitHub Pages.</span>
+    <span><a href="mailto:alaa.sofyan64@gmail.com">البريد</a> · <a href="https://www.freelancer.com/u/alaadelvideo" target="_blank" rel="noopener">فري لانسر</a> · <a href="https://contra.com/alaa_adel_k4jn08qd" target="_blank" rel="noopener">كونترا</a> · <a href="index.html" hreflang="en" lang="en">English</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  if(!/[?&]noanim/.test(location.search)){document.documentElement.classList.add('js');}
+  var header=document.getElementById('site-header');
+  var onScroll=function(){
+    if(window.scrollY>8){header.classList.add('scrolled');}else{header.classList.remove('scrolled');}
+  };
+  onScroll();
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  var yearEl=document.getElementById('year');
+  if(yearEl){yearEl.textContent=new Date().getFullYear();}
+
+  var items=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    items.forEach(function(el){el.classList.add('in');});
+    return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+    });
+  },{rootMargin:'0px 0px -8% 0px',threshold:0.12});
+  items.forEach(function(el,i){
+    el.style.transitionDelay=Math.min(i*40,240)+'ms';
+    io.observe(el);
+  });
+})();
+</script>
+</body>
+</html>
