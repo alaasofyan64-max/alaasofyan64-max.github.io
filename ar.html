@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23c6a972' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0a0a0b;
@@ -369,8 +369,11 @@
       <div class="work-grid">
         <article class="case reveal">
           <div class="case-media">
-            <img class="shot" src="sanad-home.jpg" alt="قالب سند، الصفحة الرئيسية على شاشة حاسوب" width="1440" height="1985" loading="lazy">
-            <img class="phone" src="sanad-mobile.jpg" alt="قالب سند على شاشة هاتف" width="390" height="1053" loading="lazy">
+            <picture>
+              <source type="image/webp" srcset="sanad-home-720.webp 720w, sanad-home.webp 1100w" sizes="(max-width: 960px) 92vw, 900px">
+              <img class="shot" src="sanad-home.jpg" alt="قالب سند، الصفحة الرئيسية على شاشة حاسوب" width="1440" height="1985" loading="lazy" decoding="async">
+            </picture>
+            <img class="phone" src="sanad-mobile.webp" alt="قالب سند على شاشة هاتف" width="390" height="1053" loading="lazy">
           </div>
           <div class="case-body">
             <div class="case-head">
