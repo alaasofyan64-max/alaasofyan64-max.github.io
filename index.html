@@ -89,6 +89,11 @@
   .nav-links{display:flex;align-items:center;gap:30px}
   .nav-links a{font-size:14px;color:var(--muted);transition:color .2s var(--ease)}
   .nav-links a:hover{color:var(--ink)}
+  .lang{
+    font-size:12.5px;color:var(--muted-dim);border:1px solid var(--line);border-radius:999px;
+    padding:6px 12px;transition:color .25s var(--ease),border-color .25s var(--ease)
+  }
+  .lang:hover{color:var(--brass);border-color:rgba(198,169,114,.4)}
   .btn{
     display:inline-flex;align-items:center;gap:10px;justify-content:center;
     border-radius:999px;padding:13px 22px;font-size:14px;font-weight:500;
@@ -269,6 +274,35 @@
     .card:hover,.btn:hover{transform:none}
   }
 
+
+  /* case study */
+  .case{
+    grid-column:1/-1;border:1px solid var(--line);border-radius:22px;overflow:hidden;
+    background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.008));
+  }
+  .case-media{position:relative;aspect-ratio:16/9;background:#0d0d0f;border-bottom:1px solid var(--line)}
+  .case-media .shot{width:100%;height:100%;object-fit:cover;object-position:top center}
+  .case-media .phone{
+    position:absolute;right:26px;bottom:22px;width:19%;max-width:158px;height:74%;
+    object-fit:cover;object-position:top center;border-radius:12px;
+    border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 48px rgba(0,0,0,.6);
+  }
+  .case-body{padding:clamp(24px,3.4vw,40px);display:flex;flex-direction:column;gap:22px}
+  .case-head h3{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(26px,3vw,36px);font-weight:400;line-height:1.2;margin:0 0 10px}
+  .case-head .case-lede{margin:0;color:var(--muted);font-size:16px;line-height:1.75;max-width:62ch}
+  .case-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.6vw,34px);
+    border-top:1px solid var(--line);padding-top:24px;margin:0;
+  }
+  .case-grid dt{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin-bottom:8px}
+  .case-grid dd{margin:0;font-size:14.5px;line-height:1.7;color:var(--muted)}
+  .case-body .card-link{padding-top:0;margin-top:0}
+  @media (max-width:960px){
+    .case-media{aspect-ratio:4/3}
+    .case-media .phone{width:24%;right:16px;bottom:14px;height:70%}
+    .case-grid{grid-template-columns:1fr;gap:18px}
+  }
+
   /* ---------- responsive ---------- */
   @media (max-width:960px){
     .card.half,.card.third{grid-column:span 6}
@@ -311,7 +345,10 @@
       <a href="#process">Process</a>
       <a href="#about">About</a>
     </nav>
-    <a class="btn btn-primary" href="#contact">Start a project <span class="arrow" aria-hidden="true">↗</span></a>
+    <div style="display:flex;align-items:center;gap:12px">
+      <a class="lang" href="ar.html" hreflang="ar" lang="ar">العربية</a>
+      <a class="btn btn-primary" href="#contact">Start a project <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
   </div>
 </header>
 
@@ -356,18 +393,31 @@
       </div>
 
       <div class="work-grid">
-        <article class="card feature reveal">
-          <div class="card-media">
+        <article class="case reveal">
+          <div class="case-media">
             <img class="shot" src="sanad-home.jpg" alt="Sanad landing template, home page on a desktop screen" width="1440" height="1985" loading="lazy">
             <img class="phone" src="sanad-mobile.jpg" alt="Sanad landing template on a phone screen" width="390" height="1053" loading="lazy">
           </div>
-          <div class="card-body">
-            <div class="card-top">
-              <span class="tag">Landing template · 3 pages · Arabic RTL</span>
-              <span class="pill">Live</span>
+          <div class="case-body">
+            <div class="case-head">
+              <p class="eyebrow">Case study 01 · Landing template · Arabic RTL</p>
+              <h3>Sanad</h3>
+              <p class="case-lede">A landing template for Arabic agencies and studios: home, about and pricing, in a light and a dark palette the visitor keeps.</p>
             </div>
-            <h3>Sanad</h3>
-            <p>A right-to-left template for agencies and studios: home, about and pricing pages, a light and dark palette the visitor keeps, hand-written HTML and CSS with no dependencies.</p>
+            <dl class="case-grid">
+              <div>
+                <dt>The brief</dt>
+                <dd>Arabic first, not an English layout mirrored. The type, the rhythm and the direction had to work right to left from the first line.</dd>
+              </div>
+              <div>
+                <dt>What I built</dt>
+                <dd>Three pages and eleven sections, hand-written HTML and CSS. No frameworks, no paid assets, two licensed free fonts, light and dark saved per visitor.</dd>
+              </div>
+              <div>
+                <dt>What it does</dt>
+                <dd>Live on GitHub Pages. Theme switches without a reload, the same components hold on phone and desktop, and the files are ready to hand over.</dd>
+              </div>
+            </dl>
             <a class="card-link" href="https://alaasofyan64-max.github.io/sanad-demo/" target="_blank" rel="noopener">View the live demo <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
         </article>
@@ -562,7 +612,7 @@
 <footer>
   <div class="wrap foot">
     <span>© <span id="year">2026</span> Alaa Adel. Built by hand, hosted on GitHub Pages.</span>
-    <span><a href="mailto:alaa.sofyan64@gmail.com">Email</a> · <a href="https://www.freelancer.com/u/alaadelvideo" target="_blank" rel="noopener">Freelancer</a> · <a href="https://contra.com/alaa_adel_k4jn08qd" target="_blank" rel="noopener">Contra</a></span>
+    <span><a href="mailto:alaa.sofyan64@gmail.com">Email</a> · <a href="https://www.freelancer.com/u/alaadelvideo" target="_blank" rel="noopener">Freelancer</a> · <a href="https://contra.com/alaa_adel_k4jn08qd" target="_blank" rel="noopener">Contra</a> · <a href="ar.html" hreflang="ar" lang="ar">العربية</a></span>
   </div>
 </footer>
 
