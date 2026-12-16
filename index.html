@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alaa Adel | Video, AI spots and landing pages</title>
-<meta name="description" content="Alaa Adel, an independent studio for video editing, AI-generated spots and hand-built landing pages. Brief to delivery by one pair of hands.">
+<title>SOVINIX | Creative Digital Studio</title>
+<meta name="description" content="SOVINIX is a creative digital studio: film production, video editing, visual design, AI content and digital solutions. Founded by Eng. Alaa Adel.">
 <meta name="theme-color" content="#0a0a0b">
 <link rel="canonical" href="https://alaasofyan64-max.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Alaa Adel | Video, AI spots and landing pages">
-<meta property="og:description" content="Video editing, AI-generated spots and hand-built landing pages. One pair of hands from brief to delivery.">
+<meta property="og:title" content="SOVINIX | Creative Digital Studio">
+<meta property="og:description" content="Film production, video editing, visual design, AI content and digital solutions. Create what matters.">
 <meta property="og:url" content="https://alaasofyan64-max.github.io/">
-<meta property="og:image" content="https://alaasofyan64-max.github.io/sanad-home.jpg">
+<meta property="og:image" content="https://alaasofyan64-max.github.io/sovinix-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23c6a972' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="sovinix-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -80,11 +80,7 @@
   header.scrolled{border-bottom-color:var(--line);background:rgba(10,10,11,.88)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:24px}
   .brand{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
-  .brand .mark{
-    width:30px;height:30px;border:1px solid var(--line-strong);border-radius:8px;
-    display:grid;place-items:center;font-family:"Instrument Serif",Georgia,serif;
-    font-size:17px;letter-spacing:0;color:var(--brass);text-transform:none;
-  }
+  .brandmark{width:34px;height:auto;display:block;flex:0 0 auto}
   .brand span.sub{color:var(--muted-dim);font-weight:400;letter-spacing:.14em}
   .nav-links{display:flex;align-items:center;gap:30px}
   .nav-links a{font-size:14px;color:var(--muted);transition:color .2s var(--ease)}
@@ -140,6 +136,9 @@
   .hero-note{display:flex;gap:28px;flex-wrap:wrap;margin-top:52px;padding-top:26px;border-top:1px solid var(--line);color:var(--muted-dim);font-size:13.5px}
   .hero-note span{display:inline-flex;align-items:center;gap:8px}
   .hero-note b{color:var(--muted);font-weight:500}
+
+  .hero-visual{margin-top:clamp(34px,4.4vw,60px)}
+  .hero-visual img{width:100%;height:auto;border-radius:22px;border:1px solid var(--line-strong);box-shadow:0 40px 90px rgba(0,0,0,.55)}
 
   /* ---------- capability strip ---------- */
   .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0}
@@ -201,6 +200,7 @@
   /* ---------- services ---------- */
   .services{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .service-grid .service:nth-child(5){grid-column:1/-1}
   .service{
     border:1px solid var(--line);border-radius:var(--radius);padding:30px 30px 26px;
     background:linear-gradient(180deg,rgba(255,255,255,.028),transparent 70%);
@@ -219,6 +219,7 @@
     font-size:13.5px;color:var(--muted-dim)
   }
   .service .price b{color:var(--ink);font-weight:500;letter-spacing:.01em}
+  .service .price.price-sub{margin-top:-6px;padding-top:14px;border-top:0}
 
   /* ---------- process ---------- */
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
@@ -335,10 +336,10 @@
 
 <header id="site-header">
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Alaa Adel, home">
-      <span class="mark" aria-hidden="true">A</span>
-      <span>Alaa Adel</span>
-      <span class="sub">Studio</span>
+    <a class="brand" href="#top" aria-label="SOVINIX, home">
+      <img class="brandmark" src="sovinix-mark.png" alt="" width="34" height="24">
+      <span>SOVINIX</span>
+      <span class="sub">Creative Digital Studio</span>
     </a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#work">Work</a>
@@ -356,29 +357,34 @@
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap">
-      <p class="eyebrow reveal"><span class="dot"></span>Video · AI production · Landing pages</p>
-      <h1 class="reveal">Video that holds attention. <em>Pages that finish the job.</em></h1>
-      <p class="lede reveal">I edit long-form and vertical video, produce AI-generated spots, and build the landing pages they point to. One pair of hands from brief to delivery.</p>
+      <p class="eyebrow reveal"><span class="dot"></span>SOVINIX · Creative Digital Studio · Egypt</p>
+      <h1 class="reveal">Create what <em>matters.</em></h1>
+      <p class="lede reveal">SOVINIX is a creative digital studio: film production, video editing, visual design, AI content and digital solutions. Founded and led by Eng. Alaa Adel, working with clients worldwide.</p>
       <div class="hero-actions reveal">
         <a class="btn btn-primary" href="#contact">Start a project <span class="arrow" aria-hidden="true">↗</span></a>
         <a class="btn btn-ghost" href="#work">See the work</a>
       </div>
       <div class="hero-note reveal">
+        <span><b>Founded by</b> Eng. Alaa Adel</span>
         <span><b>Based in Egypt</b> · GMT+2</span>
-        <span><b>Solo studio</b> · no handoffs</span>
         <span><b>Fixed quotes</b> · scoped up front</span>
       </div>
+    </div>
+    <div class="wrap hero-visual reveal">
+      <picture>
+        <img src="sovinix-hero.webp" alt="SOVINIX poster: the S film-strip logo, Creative Digital Studio, Create What Matters, Eng. Alaa Adel, Founder and Creative Director" width="1600" height="1067" loading="eager" decoding="async">
+      </picture>
     </div>
   </section>
 
   <div class="strip">
     <div class="wrap">
       <ul>
-        <li>Long-form editing</li>
-        <li>Shorts and vertical</li>
-        <li>AI video ads</li>
-        <li>Landing pages</li>
-        <li>Motion and titles</li>
+        <li>Film production</li>
+        <li>Video editing</li>
+        <li>Visual design</li>
+        <li>AI content</li>
+        <li>Digital solutions</li>
       </ul>
     </div>
   </div>
@@ -468,7 +474,7 @@
       <div class="section-head">
         <div>
           <p class="eyebrow">Services</p>
-          <h2>Four things, done properly.</h2>
+          <h2>Five disciplines, one studio.</h2>
         </div>
         <p class="lede">Starting prices are below. The final quote comes after a short brief, so you pay for the work you actually need.</p>
       </div>
@@ -476,6 +482,19 @@
       <div class="service-grid">
         <article class="service reveal">
           <span class="num">01</span>
+          <h3>Film production</h3>
+          <p>The idea, the shot plan and the look, carried through to a finished film. For brand films and product pieces where the story has to land on screen.</p>
+          <ul>
+            <li>Concept and shot plan</li>
+            <li>Direction of look, pace and tone</li>
+            <li>Production and post in one hand</li>
+            <li>Delivery in every format you need</li>
+          </ul>
+          <div class="price"><span>Quoted after a short brief</span><b>&mdash;</b></div>
+        </article>
+
+        <article class="service reveal">
+          <span class="num">02</span>
           <h3>Video editing</h3>
           <p>Story first, then rhythm. Documentary, explainer and brand edits, from raw footage to a finished cut.</p>
           <ul>
@@ -485,24 +504,25 @@
             <li>Captions and delivery in every format</li>
           </ul>
           <div class="price"><span>Starting at</span><b>$75</b></div>
-        </article>
-
-        <article class="service reveal">
-          <span class="num">02</span>
-          <h3>Shorts and vertical</h3>
-          <p>Cutdowns from your long-form, or built from scratch for the feed.</p>
-          <ul>
-            <li>Hook inside the first two seconds</li>
-            <li>Burned-in captions, safe frames</li>
-            <li>Reframed, not just cropped</li>
-            <li>Batches from one source video</li>
-          </ul>
-          <div class="price"><span>Starting at</span><b>$35</b></div>
+          <div class="price price-sub"><span>Shorts and vertical, from</span><b>$35</b></div>
         </article>
 
         <article class="service reveal">
           <span class="num">03</span>
-          <h3>AI video ads</h3>
+          <h3>Visual design</h3>
+          <p>Titles, key art and layouts that hold the film together and carry it across the page it sits on.</p>
+          <ul>
+            <li>Titles and motion graphics</li>
+            <li>Key art and thumbnails</li>
+            <li>Page and layout design</li>
+            <li>Screen-ready and print-ready files</li>
+          </ul>
+          <div class="price"><span>Quoted after a short brief</span><b>&mdash;</b></div>
+        </article>
+
+        <article class="service reveal">
+          <span class="num">04</span>
+          <h3>AI content</h3>
           <p>Concept, generated footage, edit, voice and grade. Product spots and UGC-style ads that would otherwise need a shoot to film.</p>
           <ul>
             <li>Concept and shot plan</li>
@@ -514,9 +534,9 @@
         </article>
 
         <article class="service reveal">
-          <span class="num">04</span>
-          <h3>Landing pages</h3>
-          <p>Hand-written HTML and CSS, no page builders. A page that loads fast and says one thing clearly.</p>
+          <span class="num">05</span>
+          <h3>Digital solutions</h3>
+          <p>Hand-written HTML and CSS, no page builders. A landing page that loads fast and says one thing clearly.</p>
           <ul>
             <li>Structure and copy direction</li>
             <li>Responsive on every screen</li>
@@ -573,11 +593,12 @@
       </div>
       <div class="about-grid">
         <div class="about-copy reveal">
-          <p>I am Alaa Adel. I edit documentary-style video, generate scenes with AI when a shot cannot be filmed, and build landing pages by hand in HTML and CSS.</p>
-          <p>I work alone, which keeps the details intact: the person who reads your brief is the person who makes the cut, checks the export and answers your last email.</p>
+          <p>SOVINIX is the studio of Eng. Alaa Adel. I direct and edit documentary-style film, generate scenes with AI when a shot cannot be filmed, and build landing pages by hand in HTML and CSS.</p>
+          <p>The studio runs as one pair of hands, which keeps the details intact: the person who reads your brief is the person who makes the cut, checks the export and answers your last email.</p>
           <p>Before video and web work I designed and made garments, pattern to finished piece, to fixed client deadlines. That is where the habits come from: a fit that works on the first try, and a delivery date that does not move.</p>
         </div>
         <ul class="facts reveal">
+          <li><span>Founded by</span><span>Eng. Alaa Adel, Founder &amp; Creative Director</span></li>
           <li><span>Based in</span><span>Cairo, Egypt · UTC+2</span></li>
           <li><span>Working with</span><span>Clients worldwide</span></li>
           <li><span>Languages</span><span>Arabic native · English written</span></li>
@@ -593,7 +614,7 @@
     <div class="wrap">
       <div class="contact-card reveal">
         <div>
-          <p class="eyebrow">Contact</p>
+          <p class="eyebrow">Contact · SOVINIX</p>
           <h2>Tell me what you need.</h2>
           <p class="lede">Send the goal, the footage or the product, a reference you like, and your deadline. You get a scope and a fixed price back. If you would rather judge the work first, start with a small paid test task.</p>
           <a class="mail" href="mailto:alaa.sofyan64@gmail.com">alaa.sofyan64@gmail.com</a>
@@ -615,7 +636,7 @@
 
 <footer>
   <div class="wrap foot">
-    <span>© <span id="year">2026</span> Alaa Adel. Built by hand, hosted on GitHub Pages.</span>
+    <span>© <span id="year">2026</span> SOVINIX · Creative Digital Studio. Built by hand, hosted on GitHub Pages.</span>
     <span><a href="mailto:alaa.sofyan64@gmail.com">Email</a> · <a href="https://www.freelancer.com/u/alaadelvideo" target="_blank" rel="noopener">Freelancer</a> · <a href="https://contra.com/alaa_adel_k4jn08qd" target="_blank" rel="noopener">Contra</a> · <a href="ar.html" hreflang="ar" lang="ar">العربية</a></span>
   </div>
 </footer>
