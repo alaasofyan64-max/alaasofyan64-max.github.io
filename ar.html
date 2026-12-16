@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>علاء عادل | مونتاج فيديو وإعلانات بالذكاء الاصطناعي وصفحات هبوط</title>
+<title>سوفينكس | استوديو إبداعي رقمي</title>
 <meta name="description" content="استوديو فردي للمونتاج وإعلانات الفيديو المولدة بالذكاء الاصطناعي وتصميم صفحات الهبوط. من البريف حتى التسليم بيد واحدة.">
 <meta name="theme-color" content="#0a0a0b">
 <link rel="canonical" href="https://alaasofyan64-max.github.io/ar.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="علاء عادل | مونتاج وإعلانات بالذكاء الاصطناعي وصفحات هبوط">
-<meta property="og:description" content="مونتاج فيديو، إعلانات مولدة بالذكاء الاصطناعي، وصفحات هبوط مكتوبة يدويا. يد واحدة من البريف حتى التسليم.">
+<meta property="og:title" content="سوفينكس | استوديو إبداعي رقمي">
+<meta property="og:description" content="إنتاج فيلم، مونتاج فيديو، تصميم بصري، محتوى بالذكاء الاصطناعي، وحلول رقمية. اصنع ما يهم.">
 <meta property="og:url" content="https://alaasofyan64-max.github.io/ar.html">
-<meta property="og:image" content="https://alaasofyan64-max.github.io/sanad-home.jpg">
+<meta property="og:image" content="https://alaasofyan64-max.github.io/sovinix-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23c6a972' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="sovinix-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
@@ -77,11 +77,7 @@
   header.scrolled{border-bottom-color:var(--line);background:rgba(10,10,11,.88)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
   .brand{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:600}
-  .brand .mark{
-    width:32px;height:32px;border:1px solid var(--line-strong);border-radius:8px;
-    display:grid;place-items:center;font-family:"Amiri",Georgia,serif;
-    font-size:17px;color:var(--brass);
-  }
+  .brandmark{width:34px;height:auto;display:block;flex:0 0 auto}
   .brand span.sub{color:var(--muted-dim);font-weight:400;font-size:13px}
   .nav-links{display:flex;align-items:center;gap:28px}
   .nav-links a{font-size:14.5px;color:var(--muted);transition:color .2s var(--ease)}
@@ -130,6 +126,8 @@
   .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
   .hero-note{display:flex;gap:26px;flex-wrap:wrap;margin-top:46px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted-dim);font-size:13.5px}
   .hero-note b{color:var(--muted);font-weight:500}
+  .hero-visual{margin-top:clamp(34px,4.4vw,60px)}
+  .hero-visual img{width:100%;height:auto;border-radius:22px;border:1px solid var(--line-strong);box-shadow:0 40px 90px rgba(0,0,0,.55)}
 
   .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0}
   .strip ul{list-style:none;margin:0;padding:20px 0;display:flex;flex-wrap:wrap;gap:12px 38px;justify-content:space-between;align-items:center}
@@ -199,6 +197,8 @@
     font-size:14px;color:var(--muted-dim)
   }
   .service .price b{color:var(--ink);font-weight:600;font-size:17px}
+  .service .price.price-sub{margin-top:-6px;padding-top:14px;border-top:0}
+  .service-grid .service:nth-child(5){grid-column:1/-1}
 
   .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
   .step{padding:28px 0 0 28px;border-left:1px solid var(--line)}
@@ -309,10 +309,10 @@
 
 <header id="site-header">
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="علاء عادل، الصفحة الرئيسية">
-      <span class="mark" aria-hidden="true">ع</span>
-      <span>علاء عادل</span>
-      <span class="sub">استوديو</span>
+    <a class="brand" href="#top" aria-label="سوفينكس، الصفحة الرئيسية">
+      <img class="brandmark" src="sovinix-mark.png" alt="" width="34" height="24">
+      <span>SOVINIX</span>
+      <span class="sub">استوديو إبداعي رقمي</span>
     </a>
     <nav class="nav-links" aria-label="أقسام الموقع">
       <a href="#work">الأعمال</a>
@@ -330,29 +330,34 @@
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap">
-      <p class="eyebrow reveal"><span class="dot"></span>مونتاج · إنتاج بالذكاء الاصطناعي · صفحات هبوط</p>
-      <h1 class="reveal">فيديو يشد الانتباه، <em>وصفحات تكمل المهمة.</em></h1>
-      <p class="lede reveal">أحرر الفيديو الطويل والرأسي، وأنتج إعلانات مولدة بالذكاء الاصطناعي، وأبني صفحات الهبوط التي توصل إليها. يد واحدة من البريف حتى التسليم.</p>
+      <p class="eyebrow reveal"><span class="dot"></span>سوفينكس · استوديو إبداعي رقمي · مصر</p>
+      <h1 class="reveal">اصنع ما <em>يهم.</em></h1>
+      <p class="lede reveal">سوفينكس استوديو إبداعي رقمي: إنتاج فيلم، مونتاج فيديو، تصميم بصري، محتوى بالذكاء الاصطناعي، وحلول رقمية. أسسه ويقوده م. علاء عادل، ويعمل مع عملاء حول العالم.</p>
       <div class="hero-actions reveal">
         <a class="btn btn-primary" href="#contact">ابدأ مشروعا <span class="arrow" aria-hidden="true">↗</span></a>
         <a class="btn btn-ghost" href="#work">شاهد الأعمال</a>
       </div>
       <div class="hero-note reveal">
+        <span><b>المؤسس</b> · م. علاء عادل</span>
         <span><b>المقر</b> · القاهرة، UTC+2</span>
-        <span><b>استوديو فردي</b> · بلا وسطاء</span>
         <span><b>تسعير ثابت</b> · يحدد قبل البدء</span>
       </div>
+    </div>
+    <div class="wrap hero-visual reveal">
+      <picture>
+        <img src="sovinix-hero.webp" alt="بوستر سوفينكس: شعار S على شكل شريط فيلم، استوديو إبداعي رقمي، اصنع ما يهم، م. علاء عادل، المؤسس والمدير الإبداعي" width="1600" height="1067" loading="eager" decoding="async">
+      </picture>
     </div>
   </section>
 
   <div class="strip">
     <div class="wrap">
       <ul>
-        <li>مونتاج الفيديو الطويل</li>
-        <li>شورتس ومقاطع رأسية</li>
-        <li>إعلانات بالذكاء الاصطناعي</li>
-        <li>صفحات هبوط</li>
-        <li>موشن وعناوين</li>
+        <li>إنتاج الفيلم</li>
+        <li>مونتاج الفيديو</li>
+        <li>التصميم البصري</li>
+        <li>محتوى الذكاء الاصطناعي</li>
+        <li>الحلول الرقمية</li>
       </ul>
     </div>
   </div>
@@ -442,7 +447,7 @@
       <div class="section-head">
         <div>
           <p class="eyebrow">الخدمات</p>
-          <h2>أربع خدمات، تنفذ كما يجب.</h2>
+          <h2>خمس تخصصات، استوديو واحد.</h2>
         </div>
         <p class="lede">الأسعار أدناه نقطة بداية. السعر النهائي يحدد بعد بريف قصير، فتدفع مقابل العمل الذي تحتاجه فعلا.</p>
       </div>
@@ -450,8 +455,21 @@
       <div class="service-grid">
         <article class="service reveal">
           <span class="num">01</span>
+          <h3>إنتاج الفيلم</h3>
+          <p>الفكرة وخطة اللقطات والشكل البصري، حتى فيلم جاهز للتسليم. لأفلام العلامة وقطع المنتجات التي يجب أن تصل قصتها إلى الشاشة.</p>
+          <ul>
+            <li>فكرة وخطة لقطات</li>
+            <li>إدارة الشكل والإيقاع والنبرة</li>
+            <li>تنفيذ ومونتاج بيد واحدة</li>
+            <li>تسليم بكل الصيغ التي تحتاجها</li>
+          </ul>
+          <div class="price"><span>يحدد بعد بريف قصير</span><b>&mdash;</b></div>
+        </article>
+
+        <article class="service reveal">
+          <span class="num">02</span>
           <h3>مونتاج الفيديو</h3>
-          <p>الحكاية أولا ثم الإيقاع. أفلام وثائقية ومواد تعريفية وتجارية، من الخام إلى نسخة نهائية.</p>
+          <p>الحكاية أولا، ثم الإيقاع. مونتاج وثائقي وشرح وإعلانات علامة، من المادة الخام إلى نسخة نهائية.</p>
           <ul>
             <li>تجميع وبناء وإيقاع</li>
             <li>موازنة صوت وموسيقى</li>
@@ -459,25 +477,26 @@
             <li>نصوص مكتوبة وتسليم بكل الصيغ</li>
           </ul>
           <div class="price"><span>يبدأ من</span><b>$75</b></div>
-        </article>
-
-        <article class="service reveal">
-          <span class="num">02</span>
-          <h3>شورتس ومقاطع رأسية</h3>
-          <p>مقاطع مختصرة من فيلمك الطويل، أو مبنية من الصفر للسوشيال.</p>
-          <ul>
-            <li>خطاف داخل أول ثانيتين</li>
-            <li>نصوص مدمجة وإطارات آمنة</li>
-            <li>إعادة تأطير لا قص فقط</li>
-            <li>دفعات من مادة واحدة</li>
-          </ul>
-          <div class="price"><span>يبدأ من</span><b>$35</b></div>
+          <div class="price price-sub"><span>شورتس ومقاطع رأسية، من</span><b>$35</b></div>
         </article>
 
         <article class="service reveal">
           <span class="num">03</span>
-          <h3>إعلانات فيديو بالذكاء الاصطناعي</h3>
-          <p>الفكرة واللقطات المولدة والمونتاج والصوت والتدريج. إعلانات منتجات وإعلانات بأسلوب UGC كان تصويرها سيحتاج فريقا كاملا.</p>
+          <h3>التصميم البصري</h3>
+          <p>عناوين وفنون رئيسية وتخطيطات تحمل الفيلم وتنقله إلى الصفحة التي يعرض عليها.</p>
+          <ul>
+            <li>عناوين وموشن جرافيك</li>
+            <li>فن رئيسي وصور مصغرة</li>
+            <li>تصميم صفحات وتخطيطات</li>
+            <li>ملفات جاهزة للشاشة والطباعة</li>
+          </ul>
+          <div class="price"><span>يحدد بعد بريف قصير</span><b>&mdash;</b></div>
+        </article>
+
+        <article class="service reveal">
+          <span class="num">04</span>
+          <h3>محتوى الذكاء الاصطناعي</h3>
+          <p>فكرة ولقطات مولدة ومونتاج وتعليق وتصحيح لوني. إعلانات منتجات وإعلانات بأسلوب المحتوى الحقيقي كانت تحتاج تصويرا كاملا.</p>
           <ul>
             <li>فكرة وخطة لقطات</li>
             <li>لقطات مولدة بهوية بصرية ثابتة</li>
@@ -488,9 +507,9 @@
         </article>
 
         <article class="service reveal">
-          <span class="num">04</span>
-          <h3>صفحات الهبوط</h3>
-          <p>HTML وCSS مكتوبتان يدويا، بلا أدوات بناء صفحات. صفحة سريعة التحميل تقول شيئا واحدا بوضوح.</p>
+          <span class="num">05</span>
+          <h3>الحلول الرقمية</h3>
+          <p>HTML وCSS مكتوبة يدويا، بلا برامج بناء صفحات. صفحة هبوط تحمل بسرعة وتقول شيئا واحدا بوضوح.</p>
           <ul>
             <li>هيكل وتوجيه للنصوص</li>
             <li>متوافقة مع كل الشاشات</li>
@@ -547,11 +566,12 @@
       </div>
       <div class="about-grid">
         <div class="about-copy reveal">
-          <p>أنا علاء عادل. أحرر فيديو بأسلوب وثائقي، وأولد المشاهد بالذكاء الاصطناعي حين يتعذر تصويرها، وأبني صفحات الهبوط بـHTML وCSS يدويا.</p>
-          <p>أعمل منفردا، وهذا ما يحفظ التفاصيل: من يقرأ بريفك هو من ينفذ المونتاج، ويراجع التصدير، ويجيب رسالتك الأخيرة.</p>
+          <p>سوفينكس هو استوديو م. علاء عادل. أخرج وأحرر فيلما بأسلوب وثائقي، وأولد المشاهد بالذكاء الاصطناعي حين يتعذر تصويرها، وأبني صفحات الهبوط بـHTML وCSS يدويا.</p>
+          <p>الاستوديو يعمل بيد واحدة، وهذا ما يحفظ التفاصيل: من يقرأ بريفك هو من ينفذ المونتاج، ويراجع التصدير، ويجيب رسالتك الأخيرة.</p>
           <p>قبل الفيديو والويب صممت وصنعت ملابس، من الباترون إلى القطعة النهائية، بمواعيد تسليم ثابتة للعملاء. من هناك جاءت العادة: قياس ينجح من أول مرة، وموعد تسليم لا يتأخر.</p>
         </div>
         <ul class="facts reveal">
+          <li><span>المؤسس</span><span>م. علاء عادل، المؤسس والمدير الإبداعي</span></li>
           <li><span>المقر</span><span>القاهرة، مصر · UTC+2</span></li>
           <li><span>أعمل مع</span><span>عملاء حول العالم</span></li>
           <li><span>اللغات</span><span>العربية · الإنجليزية كتابة</span></li>
@@ -589,7 +609,7 @@
 
 <footer>
   <div class="wrap foot">
-    <span>© <span id="year">2026</span> علاء عادل. مكتوب يدويا، مستضاف على GitHub Pages.</span>
+    <span>© <span id="year">2026</span> سوفينكس · استوديو إبداعي رقمي. مكتوب يدويا، مستضاف على GitHub Pages.</span>
     <span><a href="mailto:alaa.sofyan64@gmail.com">البريد</a> · <a href="https://www.freelancer.com/u/alaadelvideo" target="_blank" rel="noopener">فري لانسر</a> · <a href="https://contra.com/alaa_adel_k4jn08qd" target="_blank" rel="noopener">كونترا</a> · <a href="index.html" hreflang="en" lang="en">English</a></span>
   </div>
 </footer>
