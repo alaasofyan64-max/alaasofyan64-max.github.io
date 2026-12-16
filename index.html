@@ -328,6 +328,7 @@
     .card-body{padding:20px}
   }
 </style>
+<noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -621,6 +622,12 @@
 
 <script>
 (function(){
+  var __revealed=false;
+  window.setTimeout(function(){
+    if(!__revealed){
+      document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+    }
+  },2500);
   if(!/[?&]noanim/.test(location.search)){document.documentElement.classList.add('js');}
   var header=document.getElementById('site-header');
   var onScroll=function(){
@@ -638,6 +645,7 @@
     return;
   }
   var io=new IntersectionObserver(function(entries){
+    __revealed=true;
     entries.forEach(function(e){
       if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
     });
